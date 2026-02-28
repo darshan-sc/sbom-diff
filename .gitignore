@@ -4,3 +4,4 @@ dist/
 sbom-diff.md
 sbom-diff.json
 .sbom-diff.json
+.claude
